@@ -1,0 +1,5 @@
+{
+  "name": "CDMS Auto Print System",
+  "description": "A system to search and auto-print CDMS records.",
+  "requestFramePermissions": []
+}
